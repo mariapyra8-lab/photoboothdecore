@@ -1,0 +1,2 @@
+# photoboothdecore
+photobooth
